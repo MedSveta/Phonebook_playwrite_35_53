@@ -5,3 +5,8 @@ pip install -r requirements.txt
 
 pytest
 
+python -m pytest tests/test_auth.py --headed --slowmo 1000
+
+pytest --headed --slowmo 1000
+
+playwrite install # для установки chromium и т.д
